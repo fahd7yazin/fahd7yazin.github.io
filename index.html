@@ -24,37 +24,43 @@
       <tr>
         <td>
 
+
           <!-- Name / Navigation -->
           <table border="0" class="bg_colour"
             style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
             <tbody>
               <tr>
-                <td style="padding:2.5%; width:20%; max-width:20%">
-                  <a href="images/ProfilePicture.jpg"><img src="images/ProfilePicture.jpg" class="img-circle"
-                      style="width:150px; height:150px; border-radius:50%; object-fit:cover;" alt="profile photo"></a>
+                <td style="padding:2.5%; width:20%; max-width:20%;">
+                  <a href="images/ProfilePicture.jpg">
+                    <img src="images/ProfilePicture.jpg" class="img-circle"
+                      style="width:150px; height:150px; border-radius:50%; object-fit:cover;" alt="profile photo">
+                  </a>
                 </td>
+
                 <td style="padding:2.5%; width:60%; vertical-align:middle; text-align:center;">
                   <h1>
                     <name>Fahd Yazin</name>
                   </h1>
                   <p>
+                    <a href="#talks" onclick="Expand('talks')">Talks & Presentations</a>
+                    &nbsp|&nbsp;
+                    <a href="#experience" onclick="Expand('experience')">Experience</a>
                     &nbsp|&nbsp;
                     <a href="#publications" onclick="Expand('publications')">Publications</a>
                     &nbsp|&nbsp;
-                    <a href="#blogs" onclick="Expand('blogs')">Blogs</a>
-                    &nbsp|&nbsp;
                     <a href="#projects" onclick="Expand('projects')">Projects</a>
                     &nbsp|&nbsp;
-                    <a href="mailto:fahd7yazin@gmail.com">Contact</a>
-                    &nbsp|&nbsp;
+                    <a href="#essays" onclick="Expand('essays')">Essays</a>
                   </p>
                 </td>
-                <td style="padding:2.5%; width:20%; max-width:20%"></td>
+
+                <td style="padding:2.5%; width:20%; max-width:20%;"></td>
               </tr>
             </tbody>
           </table>
 
           <hr class="soft">
+
 
           <!-- About / Bio Section -->
           <table style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
@@ -189,9 +195,10 @@
 
           <!-- Publications -->
           <button style="border:0; background:transparent; outline:none;" type="button" class="collapsible"
-            data-toggle="collapse" data-target="#content-publications">
+            data-toggle="collapse" data-target="#content-publications" id="publications">
             <heading>Publications</heading>
           </button>
+
           <div id="content-publications" class="collapse in" style="margin-top:15px; margin-bottom:25px;">
             <div style="margin-left:40px;">
               <p style="font-style:italic; margin-bottom:0;">Fragmentation and multithreading of experience in the
@@ -288,7 +295,7 @@
                       advancing the study of neural volatility in aging.</p>
                   </td>
                 </tr>
-                
+
               </tbody>
             </table>
           </div>
