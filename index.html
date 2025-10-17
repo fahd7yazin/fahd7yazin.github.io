@@ -2,14 +2,8 @@
 <html lang="en">
 
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <!-- Hi, Rishab Here. Please DELETE the two <script> tags below if you use this HTML, otherwise my analytics will track your page -->
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-
-
+  <meta charset="UTF-8">
   <title>Fahd Yazin</title>
-
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
   <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
@@ -18,85 +12,62 @@
 
   <meta name="author" content="Fahd Yazin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="Description" content="Fahd Yazin | PhD @ University of Edinbrugh">
-  <meta name="keywords" content="Fahd Yazin. Neuroscience">
-
-  <!-- <link rel="stylesheet" type="text/css" href="stylesheet.css"> -->
+  <meta name="description" content="Fahd Yazin | PhD @ University of Edinburgh">
+  <meta name="keywords" content="Fahd Yazin, Neuroscience">
   <link rel="icon" type="image/png" href="images/RK.png">
 </head>
 
 <body class="bg_colour">
-  <table border=0 class="bg_colour"
-    style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+  <table border="0" class="bg_colour"
+    style="width:100%; max-width:800px; margin:auto; border-spacing:0; border-collapse:separate;">
     <tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
+      <tr>
+        <td>
 
-          <!-- Name tab -->
-          <table border=0 class="bg_colour"
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+          <!-- Name / Navigation -->
+          <table border="0" class="bg_colour"
+            style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
             <tbody>
-
-              <tr style="padding:0px">
-                <td style="padding:2.5%;width:20%;max-width:20%">
-                  <a href="images/profile.jpeg"><img style="width:100%;max-width:100%" alt="profile photo"
-                      src="images/profile.jpeg" class="img-circle"></a>
+              <tr>
+                <td style="padding:2.5%; width:20%; max-width:20%">
+                  <a href="images/profile.jpeg"><img src="images/profile.jpeg" class="img-circle"
+                      style="width:100%; max-width:100%;" alt="profile photo"></a>
                 </td>
-                <td style="padding:2.5%;width:60%;vertical-align:middle">
-                  <p style="text-align:center">
-                  <h1 style="text-align:center">
+                <td style="padding:2.5%; width:60%; vertical-align:middle; text-align:center;">
+                  <h1>
                     <name>Fahd Yazin</name>
                   </h1>
-                  </p>
-                  <p style="text-align:center">
+                  <p>
                     &nbsp|&nbsp;
-                    <a href="#publications" onclick=Expand("publications")>Publications</a>
+                    <a href="#publications" onclick="Expand('publications')">Publications</a>
                     &nbsp|&nbsp;
-                    <a href="#blogs" onclick=Expand("blogs")>Blogs</a>
+                    <a href="#blogs" onclick="Expand('blogs')">Blogs</a>
                     &nbsp|&nbsp;
-                    <a href="#projects" onclick=Expand("projects")>Projects</a>
+                    <a href="#projects" onclick="Expand('projects')">Projects</a>
                     &nbsp|&nbsp;
                     <a href="mailto:fahd7yazin@gmail.com">Contact</a>
                     &nbsp|&nbsp;
                   </p>
                 </td>
-                <td style="padding:2.5%;width:10%;max-width:10%">
-                  <!-- Empty cell for now -->
-                </td>
+                <td style="padding:2.5%; width:20%; max-width:20%"></td>
               </tr>
-
-              <!-- <tr>
-                    <td colspan="2">
-                        <p style="text-align:center">
-                            &nbsp|&nbsp
-                            <a href="#news" onclick=Expand("news")>News</a>
-                            &nbsp|&nbsp
-                            <a href="#experience" onclick=Expand("experience")>Experience</a>
-                            &nbsp|&nbsp
-                            <a href="#publications" onclick=Expand("publications")>Publications</a>
-                            &nbsp|&nbsp
-                            <a href="#projects" onclick=Expand("projects")>Projects</a>
-                            &nbsp|&nbsp
-                            <a href="#contact" onclick=Expand("contact")>Contact</a>
-                            &nbsp|&nbsp
-                        </p>
-                    </td>
-                    </tr> -->
             </tbody>
           </table>
 
+          <hr class="soft">
 
           <!-- About / Bio Section -->
-          <table style="width:100%; border:0; border-spacing:0; border-collapse:separate; margin:auto;">
+          <table style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
             <tbody>
-              <tr style="padding:0;">
-                <td style="padding:2.5%; width:63%; vertical-align:middle;">
+              <tr>
+                <td style="padding:2.5%; width:100%; vertical-align:middle;">
                   <p>
-                    Hey there, I'm Fahd!
-                    I'm a PhD researcher at the University of Edinburgh. My work aims to understand how the prefrontal
-                    cortex constructs and updates internal models of the world. My research uses neuroimaging and
-                    computational approaches to theorize how the prefrontal cortex learns, predicts, and generates our
-                    experience of the world.
+                    Hey there, I'm Fahd! I'm a PhD researcher at the University of Edinburgh. My work aims to
+                    understand how the prefrontal cortex constructs and updates internal models of the world. My
+                    research
+                    uses neuroimaging and computational approaches to theorize how the prefrontal cortex learns,
+                    predicts,
+                    and generates our experience of the world.
                   </p>
 
                   <p>
@@ -117,213 +88,147 @@
               </tr>
             </tbody>
           </table>
+
           <hr class="soft">
 
-
-
-
-
           <!-- Talks & Presentations -->
-          <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-            class="collapsible" data-toggle="collapse" data-target="#content-talks" id="talks">
+          <button style="border:0; background:transparent; outline:none;" type="button" class="collapsible"
+            data-toggle="collapse" data-target="#content-talks" id="talks">
             <heading>Talks & Presentations</heading>
           </button>
-
-          <div id="content-talks" class="collapse in" style="margin-top:15px;">
+          <div id="content-talks" class="collapse in" style="margin-top:15px; margin-bottom:25px;">
             <ul style="list-style:none; padding:0; margin:0;">
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2025</span> –
-                <em>Talk</em> at <strong>British Association of Cognitive Neuroscience</strong>, UK
+                <span style="color:#2b4f81; font-weight:600;">2025</span> – <em>Talk</em> at <strong>British Association
+                  of Cognitive Neuroscience</strong>, UK
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2025</span> –
-                <em>Poster</em> at <strong>Cognitive Computational Neuroscience</strong>, Netherlands
+                <span style="color:#2b4f81; font-weight:600;">2025</span> – <em>Poster</em> at <strong>Cognitive
+                  Computational Neuroscience</strong>, Netherlands
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2025</span> –
-                <em>Talk</em> at <strong>Edinburgh Cognitive Science Workshop</strong>, UK
+                <span style="color:#2b4f81; font-weight:600;">2025</span> – <em>Talk</em> at <strong>Edinburgh
+                  Cognitive Science Workshop</strong>, UK
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2025</span> –
-                <em>Talk</em> at <strong>Brain, Cognition & Development Seminar</strong>, PPLS Edinburgh
+                <span style="color:#2b4f81; font-weight:600;">2025</span> – <em>Talk</em> at <strong>Brain, Cognition
+                  & Development Seminar</strong>, PPLS Edinburgh
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2024</span> –
-                <em>Talk</em> at <strong>Human Cognitive Neuroscience Seminar</strong>, PPLS Edinburgh
+                <span style="color:#2b4f81; font-weight:600;">2024</span> – <em>Talk</em> at <strong>Human Cognitive
+                  Neuroscience Seminar</strong>, PPLS Edinburgh
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2024</span> –
-                <em>Accepted Poster</em> at <strong>Cognitive Computational Neuroscience</strong>, MIT
-                <span style="color:#666;">(couldn’t attend due to visa)</span>
+                <span style="color:#2b4f81; font-weight:600;">2024</span> – <em>Accepted Poster</em> at
+                <strong>Cognitive
+                  Computational Neuroscience</strong>, MIT <span style="color:#666;">(couldn’t attend due to
+                  visa)</span>
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">July 2024</span> –
-                <em>Talk</em> at <strong>BPN Lab</strong>, Hamburg
+                <span style="color:#2b4f81; font-weight:600;">July 2024</span> – <em>Talk</em> at <strong>BPN
+                  Lab</strong>,
+                Hamburg
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">July 2024</span> –
-                <em>Talk</em> at <strong>CCC Colloquium</strong> –
-                <q>Will to Predict: How models are created which create our world</q>, Budapest
+                <span style="color:#2b4f81; font-weight:600;">July 2024</span> – <em>Talk</em> at <strong>CCC
+                  Colloquium</strong>
+                – <q>Will to Predict: How models are created which create our world</q>, Budapest
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2024</span> –
-                <em>Poster</em> at <strong>Federation of European Neurosciences</strong>, Vienna
+                <span style="color:#2b4f81; font-weight:600;">2024</span> – <em>Poster</em> at <strong>Federation of
+                  European Neurosciences</strong>, Vienna
               </li>
-
               <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2023</span> –
-                <em>Talk</em> at <strong>Human Cognitive Neuroscience Seminar</strong>, PPLS Edinburgh
+                <span style="color:#2b4f81; font-weight:600;">2023</span> – <em>Talk</em> at <strong>Human Cognitive
+                  Neuroscience Seminar</strong>, PPLS Edinburgh
               </li>
-
-              <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2021</span> –
-                <em>Poster</em> at <strong>Annual Conference of Cognitive Sciences (ACCS)</strong>, IISc India
-              </li>
-
-              <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2019</span> –
-                <em>Talk</em> at <strong>Annual Conference of Cognitive Sciences (ACCS)</strong>, BITS Goa, India
-              </li>
-
-              <li style="margin-bottom:15px;">
-                <span style="color:#2b4f81; font-weight:600;">2018</span> –
-                <em>Talk</em> at <strong>Annual Conference of Cognitive Sciences (ACCS)</strong>, IIT Guwahati, India
-              </li>
-
             </ul>
           </div>
 
           <hr class="soft">
 
-
           <!-- Experience -->
-
-          <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-            class="collapsible" data-toggle="collapse" data-target="#content-experience" id="experience">
+          <button style="border:0; background:transparent; outline:none;" type="button" class="collapsible"
+            data-toggle="collapse" data-target="#content-experience" id="experience">
             <heading>Experience</heading>
           </button>
-          <div id="content-experience" class="collapse in">
-
-            <table border=0 class="bg_colour"
-              style="padding:20px; width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
+          <div id="content-experience" class="collapse in" style="margin-bottom:25px;">
+            <table border="0" class="bg_colour"
+              style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
               <tbody>
-
                 <tr>
                   <td style="padding:10px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/edinburgh_logo.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/edinburgh_logo.png' width="120"></div>
                   </td>
                   <td style="padding:10px; width:75%; vertical-align:top">
                     <papertitle style="color:gray"><big>Doctoral Student</big></papertitle>
                     <papertitle><big> | PPLS, University of Edinburgh</big></papertitle>
-                    <br>
-                    March '22 - Present
-                    <br><br>
+                    <br>March '22 - Present
                     <p>Pursuing a PhD in neuroscience, investigating how the prefrontal cortex constructs and updates
                       internal models of the world using neuroimaging and computational approaches.</p>
                   </td>
                 </tr>
-
                 <tr>
                   <td style="padding:10px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/nbrec_logo.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/nbrec_logo.png' width="120"></div>
                   </td>
                   <td style="padding:10px; width:75%; vertical-align:top">
                     <papertitle style="color:gray"><big>Research Assistant</big></papertitle>
                     <papertitle><big> | National Brain Research Centre, India</big></papertitle>
-                    <br>
-                    Jan '18 - Jul '21
-                    <br><br>
+                    <br>Jan '18 - Jul '21
                     <p>Worked on incorporating neuroscience into industry and startups, as well as leading independent
                       projects. Applied computational neuroscience methods and contributed to research and consulting
                       initiatives.</p>
                   </td>
                 </tr>
-
-
-
-
               </tbody>
             </table>
           </div>
+
           <hr class="soft">
 
-
-
           <!-- Publications -->
-
-          <button style="border:0px transparent; background-color: transparent; outline:none;" type="button"
-            class="collapsible" data-toggle="collapse" data-target="#content-publications">
+          <button style="border:0; background:transparent; outline:none;" type="button" class="collapsible"
+            data-toggle="collapse" data-target="#content-publications">
             <heading>Publications</heading>
           </button>
-
-          <div id="content-publications" class="collapse in">
-            <div style="margin-left:40px; margin-top:10px;">
-
-              <p style="font-style:italic;">
-                Fragmentation and multithreading of experience in the default-mode network
-              </p>
-              <p>F Yazin, G Majumdar, N Bramley, P Hoffman</p>
+          <div id="content-publications" class="collapse in" style="margin-top:15px; margin-bottom:25px;">
+            <div style="margin-left:40px;">
+              <p style="font-style:italic; margin-bottom:0;">Fragmentation and multithreading of experience in the
+                default-mode network</p>
+              <p style="margin-top:0;">F Yazin, G Majumdar, N Bramley, P Hoffman</p>
               <p><em>Nature Communications</em> 16 (1), 8401</p>
-              <br>
 
-              <p style="font-style:italic;">
-                Emotion dynamics as hierarchical Bayesian inference in time
-              </p>
-              <p>G Majumdar, F Yazin, A Banerjee, D Roy</p>
+              <p style="font-style:italic; margin-top:20px; margin-bottom:0;">Emotion dynamics as hierarchical Bayesian
+                inference in time</p>
+              <p style="margin-top:0;">G Majumdar, F Yazin, A Banerjee, D Roy</p>
               <p><em>Cerebral Cortex</em> 33 (7), 3750–3772</p>
-              <br>
 
-              <p style="font-style:italic;">
-                Contextual prediction errors reorganize naturalistic episodic memories in time
-              </p>
-              <p>F Yazin, M Das, A Banerjee, D Roy</p>
+              <p style="font-style:italic; margin-top:20px; margin-bottom:0;">Contextual prediction errors reorganize
+                naturalistic episodic memories in time</p>
+              <p style="margin-top:0;">F Yazin, M Das, A Banerjee, D Roy</p>
               <p><em>Scientific Reports</em> 11 (1), 12364</p>
-              <br>
 
-              <p style="font-style:italic;">
-                Aging distorts the representation of emotions by amplifying prefrontal variability
-              </p>
-              <p>G Majumdar, F Yazin, A Banerjee, D Roy</p>
+              <p style="font-style:italic; margin-top:20px; margin-bottom:0;">Aging distorts the representation of
+                emotions by amplifying prefrontal variability</p>
+              <p style="margin-top:0;">G Majumdar, F Yazin, A Banerjee, D Roy</p>
               <p><em>bioRxiv</em>, 2024.04.22.590523</p>
-
             </div>
           </div>
 
-
-
-
-
+          <hr class="soft">
 
           <!-- Projects -->
-
-          <button style="border:0px transparent; background-color: transparent; outline:none;" type="button"
-            class="collapsible" data-toggle="collapse" data-target="#content-projects" id="projects">
+          <button style="border:0; background:transparent; outline:none;" type="button" class="collapsible"
+            data-toggle="collapse" data-target="#content-projects" id="projects">
             <heading>Projects</heading>
           </button>
-          <div id="content-projects" class="collapse in">
-
-            <table
-              style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto;">
+          <div id="content-projects" class="collapse in" style="margin-bottom:25px;">
+            <table style="width:100%; border-spacing:0; border-collapse:separate; margin:auto;">
               <tbody>
-
                 <tr>
                   <td style="padding:20px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/pfc_model.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/pfc_model.png' width="120"></div>
                   </td>
                   <td style="padding:20px; width:75%; vertical-align:top">
                     <papertitle><big>Specialized computations for generalized world modelling in the prefrontal
@@ -333,16 +238,13 @@
                       states (vmPFC), organizing these states into orthogonal coordinate frames (amPFC), and
                       transitioning between these (dmPFC). These computations generalized across domains (spatial,
                       social, and sequential) and phases (learning, inference), offering a unifying account of midline
-                      PFC function across tasks and domains. This work provides new insight into how world modelling
-                      occurs in the human prefrontal cortex.</p>
+                      PFC function across tasks and domains.</p>
                   </td>
                 </tr>
 
                 <tr>
                   <td style="padding:20px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/dmn_fragmentation.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/dmn_fragmentation.png' width="120"></div>
                   </td>
                   <td style="padding:20px; width:75%; vertical-align:top">
                     <papertitle><big>Fragmentation and multithreading of experience in the default-mode network</big>
@@ -358,9 +260,7 @@
 
                 <tr>
                   <td style="padding:20px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/emotion_dynamics.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/emotion_dynamics.png' width="120"></div>
                   </td>
                   <td style="padding:20px; width:75%; vertical-align:top">
                     <papertitle><big>Emotion dynamics as hierarchical Bayesian inference in time</big></papertitle>
@@ -375,9 +275,7 @@
 
                 <tr>
                   <td style="padding:20px; width:25%; vertical-align:middle">
-                    <div class="one">
-                      <img src='images/aging_ofc_variability.png' width="120">
-                    </div>
+                    <div class="one"><img src='images/aging_ofc_variability.png' width="120"></div>
                   </td>
                   <td style="padding:20px; width:75%; vertical-align:top">
                     <papertitle><big>Aging increases orbitofrontal neural volatility during affective inference</big>
@@ -390,29 +288,23 @@
                       advancing the study of neural volatility in aging.</p>
                   </td>
                 </tr>
-
+                
               </tbody>
             </table>
           </div>
+
           <hr class="soft">
 
 
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <p>This template is a modification to Jon Barron's <a href="https://jonbarron.info/"
-              target="_blank">website</a>. Find the source code to my website <a
-              href="https://github.com/rishabkhincha/rishabkhincha.github.io" target="_blank">here</a>.</p>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <p></p>
-        </td>
-      </tr>
-  </table>
+          <p>This template is a modification of Jon Barron's <a href="https://jonbarron.info/"
+              target="_blank">website</a>.
+            Find the source code to my website <a href="https://github.com/rishabkhincha/rishabkhincha.github.io"
+              target="_blank">here</a>.</p>
 
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </body>
 
 </html>
